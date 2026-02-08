@@ -1,0 +1,75 @@
+{
+    "Ciutat Vella": {
+        "precision": 0.6613306653326664,
+        "recall": 0.7873734365693865,
+        "f1-score": 0.7188689505165851,
+        "support": 1679.0
+    },
+    "Eixample": {
+        "precision": 0.5411589156926138,
+        "recall": 0.7838616714697406,
+        "f1-score": 0.640282477563631,
+        "support": 2776.0
+    },
+    "Gr\u00e0cia": {
+        "precision": 0.3111111111111111,
+        "recall": 0.1320754716981132,
+        "f1-score": 0.18543046357615894,
+        "support": 848.0
+    },
+    "Horta-Guinard\u00f3": {
+        "precision": 0.34465408805031444,
+        "recall": 0.3120728929384966,
+        "f1-score": 0.3275552898983861,
+        "support": 878.0
+    },
+    "Les Corts": {
+        "precision": 0.28125,
+        "recall": 0.07947019867549669,
+        "f1-score": 0.12392426850258176,
+        "support": 453.0
+    },
+    "Nou Barris": {
+        "precision": 0.41635220125786165,
+        "recall": 0.4755747126436782,
+        "f1-score": 0.44399731723675384,
+        "support": 696.0
+    },
+    "Sant Andreu": {
+        "precision": 0.28125,
+        "recall": 0.10762331838565023,
+        "f1-score": 0.15567567567567567,
+        "support": 669.0
+    },
+    "Sant Mart\u00ed": {
+        "precision": 0.40134907251264756,
+        "recall": 0.4335154826958106,
+        "f1-score": 0.4168126094570928,
+        "support": 1647.0
+    },
+    "Sants-Montju\u00efc": {
+        "precision": 0.30074487895716945,
+        "recall": 0.2333815028901734,
+        "f1-score": 0.2628152969894223,
+        "support": 1384.0
+    },
+    "Sarri\u00e0-Sant Gervasi": {
+        "precision": 0.5725094577553594,
+        "recall": 0.46804123711340206,
+        "f1-score": 0.5150311968235961,
+        "support": 970.0
+    },
+    "accuracy": 0.4845,
+    "macro avg": {
+        "precision": 0.4111710390669744,
+        "recall": 0.3812989925079948,
+        "f1-score": 0.37903935462398836,
+        "support": 12000.0
+    },
+    "weighted avg": {
+        "precision": 0.4514158741324887,
+        "recall": 0.4845,
+        "f1-score": 0.4540297963717425,
+        "support": 12000.0
+    }
+}

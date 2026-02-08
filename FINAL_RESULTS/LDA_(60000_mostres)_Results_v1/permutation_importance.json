@@ -1,0 +1,52 @@
+[
+  {
+    "feature": "UNITPRICE",
+    "importance_mean": 0.09889976010976718,
+    "importance_std": 0.0026631958929871644
+  },
+  {
+    "feature": "CADASTRALQUALITYID",
+    "importance_mean": 0.0928311844612376,
+    "importance_std": 0.0023091909041100577
+  },
+  {
+    "feature": "CADCONSTRUCTIONYEAR",
+    "importance_mean": 0.05558848811957063,
+    "importance_std": 0.002454267480061888
+  },
+  {
+    "feature": "PRICE",
+    "importance_mean": 0.04656566085138924,
+    "importance_std": 0.0019571366870119074
+  },
+  {
+    "feature": "CONSTRUCTEDAREA",
+    "importance_mean": 0.03667008000155472,
+    "importance_std": 0.002780147667106165
+  },
+  {
+    "feature": "CADMAXBUILDINGFLOOR",
+    "importance_mean": 0.017578675708296562,
+    "importance_std": 0.0021700937861017853
+  },
+  {
+    "feature": "CADDWELLINGCOUNT",
+    "importance_mean": 0.016157226521292242,
+    "importance_std": 0.0015317647650955552
+  },
+  {
+    "feature": "DISTANCE_TO_METRO",
+    "importance_mean": 0.010125982556630672,
+    "importance_std": 0.0020008441476661934
+  },
+  {
+    "feature": "BUILTTYPEID_1",
+    "importance_mean": 0.006219393450348678,
+    "importance_std": 0.0005645767363942852
+  },
+  {
+    "feature": "HASDOORMAN",
+    "importance_mean": 0.003889087300993579,
+    "importance_std": 0.0007498461133445065
+  }
+]
