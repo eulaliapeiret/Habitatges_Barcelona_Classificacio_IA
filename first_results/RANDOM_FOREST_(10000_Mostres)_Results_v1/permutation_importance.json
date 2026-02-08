@@ -1,0 +1,52 @@
+[
+  {
+    "feature": "CADASTRALQUALITYID",
+    "importance_mean": 0.17070481796021433,
+    "importance_std": 0.007839487137078495
+  },
+  {
+    "feature": "CADCONSTRUCTIONYEAR",
+    "importance_mean": 0.14189233105501964,
+    "importance_std": 0.008904475029905677
+  },
+  {
+    "feature": "UNITPRICE",
+    "importance_mean": 0.09776523633376734,
+    "importance_std": 0.00790545220649793
+  },
+  {
+    "feature": "CADMAXBUILDINGFLOOR",
+    "importance_mean": 0.06832534549363721,
+    "importance_std": 0.006288260835139966
+  },
+  {
+    "feature": "CADDWELLINGCOUNT",
+    "importance_mean": 0.05809539897923362,
+    "importance_std": 0.0059404165581823844
+  },
+  {
+    "feature": "PRICE",
+    "importance_mean": 0.05333306132219607,
+    "importance_std": 0.007539227661624967
+  },
+  {
+    "feature": "DISTANCE_TO_METRO",
+    "importance_mean": 0.050802574485064866,
+    "importance_std": 0.005733023819955955
+  },
+  {
+    "feature": "CONSTRUCTEDAREA",
+    "importance_mean": 0.021421046540491435,
+    "importance_std": 0.004312845436059925
+  },
+  {
+    "feature": "FLOORCLEAN",
+    "importance_mean": 0.012326954631677824,
+    "importance_std": 0.0034786766030702396
+  },
+  {
+    "feature": "HASLIFT",
+    "importance_mean": 0.00962111316498655,
+    "importance_std": 0.0036698290317833415
+  }
+]

@@ -1,0 +1,75 @@
+{
+    "Ciutat Vella": {
+        "precision": 0.6666666666666666,
+        "recall": 0.56,
+        "f1-score": 0.6086956521739131,
+        "support": 25.0
+    },
+    "Eixample": {
+        "precision": 0.6440677966101694,
+        "recall": 0.7307692307692307,
+        "f1-score": 0.6846846846846847,
+        "support": 52.0
+    },
+    "Gr\u00e0cia": {
+        "precision": 0.3,
+        "recall": 0.23076923076923078,
+        "f1-score": 0.2608695652173913,
+        "support": 13.0
+    },
+    "Horta-Guinard\u00f3": {
+        "precision": 0.6666666666666666,
+        "recall": 0.4,
+        "f1-score": 0.5,
+        "support": 20.0
+    },
+    "Les Corts": {
+        "precision": 0.2,
+        "recall": 0.25,
+        "f1-score": 0.2222222222222222,
+        "support": 4.0
+    },
+    "Nou Barris": {
+        "precision": 0.47368421052631576,
+        "recall": 0.6923076923076923,
+        "f1-score": 0.5625,
+        "support": 13.0
+    },
+    "Sant Andreu": {
+        "precision": 0.42857142857142855,
+        "recall": 0.3333333333333333,
+        "f1-score": 0.375,
+        "support": 9.0
+    },
+    "Sant Mart\u00ed": {
+        "precision": 0.4444444444444444,
+        "recall": 0.46153846153846156,
+        "f1-score": 0.4528301886792453,
+        "support": 26.0
+    },
+    "Sants-Montju\u00efc": {
+        "precision": 0.3333333333333333,
+        "recall": 0.45,
+        "f1-score": 0.3829787234042553,
+        "support": 20.0
+    },
+    "Sarri\u00e0-Sant Gervasi": {
+        "precision": 0.6923076923076923,
+        "recall": 0.5,
+        "f1-score": 0.5806451612903226,
+        "support": 18.0
+    },
+    "accuracy": 0.53,
+    "macro avg": {
+        "precision": 0.48497422391267164,
+        "recall": 0.4608717948717949,
+        "f1-score": 0.4630426197672035,
+        "support": 200.0
+    },
+    "weighted avg": {
+        "precision": 0.5444516185073723,
+        "recall": 0.53,
+        "f1-score": 0.5283673021081885,
+        "support": 200.0
+    }
+}

@@ -1,0 +1,8 @@
+{
+    "weights": "distance",
+    "p": 1,
+    "n_neighbors": 41,
+    "metric": "minkowski",
+    "leaf_size": 10,
+    "algorithm": "auto"
+}

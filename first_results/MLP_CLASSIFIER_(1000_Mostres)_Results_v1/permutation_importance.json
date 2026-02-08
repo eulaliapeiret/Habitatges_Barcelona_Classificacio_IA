@@ -1,0 +1,52 @@
+[
+  {
+    "feature": "CADASTRALQUALITYID",
+    "importance_mean": 0.09813965811965812,
+    "importance_std": 0.024362019879190105
+  },
+  {
+    "feature": "UNITPRICE",
+    "importance_mean": 0.09546102564102563,
+    "importance_std": 0.022224634347062226
+  },
+  {
+    "feature": "CADCONSTRUCTIONYEAR",
+    "importance_mean": 0.07727213675213675,
+    "importance_std": 0.019210842657039855
+  },
+  {
+    "feature": "DISTANCE_TO_METRO",
+    "importance_mean": 0.04516376068376067,
+    "importance_std": 0.01562986911063288
+  },
+  {
+    "feature": "CADMAXBUILDINGFLOOR",
+    "importance_mean": 0.02971179487179486,
+    "importance_std": 0.015186769162695327
+  },
+  {
+    "feature": "BATHNUMBER",
+    "importance_mean": 0.02910273504273505,
+    "importance_std": 0.011383600926286212
+  },
+  {
+    "feature": "PRICE",
+    "importance_mean": 0.028324786324786303,
+    "importance_std": 0.013418948444967299
+  },
+  {
+    "feature": "FLOORCLEAN",
+    "importance_mean": 0.0261919658119658,
+    "importance_std": 0.014942236084264494
+  },
+  {
+    "feature": "CADDWELLINGCOUNT",
+    "importance_mean": 0.019957606837606834,
+    "importance_std": 0.012836735258974245
+  },
+  {
+    "feature": "HASDOORMAN",
+    "importance_mean": 0.019429059829059812,
+    "importance_std": 0.012375945954912301
+  }
+]

@@ -1,0 +1,5 @@
+{
+    "metric": "l1",
+    "n_neighbors": 15,
+    "weights": "distance"
+}

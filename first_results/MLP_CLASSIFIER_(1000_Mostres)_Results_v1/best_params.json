@@ -1,0 +1,9 @@
+{
+    "n_iter_no_change": 20,
+    "momentum": 0.95,
+    "learning_rate_init": 0.1,
+    "learning_rate": "adaptive",
+    "hidden_layer_sizes": 200,
+    "alpha": 0.001,
+    "activation": "logistic"
+}

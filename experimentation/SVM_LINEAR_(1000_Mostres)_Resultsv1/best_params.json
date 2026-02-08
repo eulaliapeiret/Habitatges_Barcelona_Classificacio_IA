@@ -1,0 +1,7 @@
+{
+    "C": 316.2277660168379,
+    "class_weight": null,
+    "dual": true,
+    "loss": "squared_hinge",
+    "penalty": "l2"
+}

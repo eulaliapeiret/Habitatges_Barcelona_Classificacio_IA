@@ -1,0 +1,52 @@
+[
+  {
+    "feature": "CADCONSTRUCTIONYEAR",
+    "importance_mean": 0.07953350427350428,
+    "importance_std": 0.01356814809311136
+  },
+  {
+    "feature": "CADASTRALQUALITYID",
+    "importance_mean": 0.07821452991452991,
+    "importance_std": 0.01418738802462277
+  },
+  {
+    "feature": "UNITPRICE",
+    "importance_mean": 0.07552769230769232,
+    "importance_std": 0.011986972962859768
+  },
+  {
+    "feature": "HASLIFT",
+    "importance_mean": 0.05345675213675216,
+    "importance_std": 0.012283075709824143
+  },
+  {
+    "feature": "FLOORCLEAN",
+    "importance_mean": 0.05299213675213677,
+    "importance_std": 0.012757572778708046
+  },
+  {
+    "feature": "PRICE",
+    "importance_mean": 0.0499357264957265,
+    "importance_std": 0.010576565165661515
+  },
+  {
+    "feature": "HASWARDROBE",
+    "importance_mean": 0.044720341880341886,
+    "importance_std": 0.014209613806270028
+  },
+  {
+    "feature": "HASNORTHORIENTATION",
+    "importance_mean": 0.04141264957264959,
+    "importance_std": 0.01000888042245383
+  },
+  {
+    "feature": "DISTANCE_TO_METRO",
+    "importance_mean": 0.04109743589743592,
+    "importance_std": 0.014692186571896746
+  },
+  {
+    "feature": "CONSTRUCTEDAREA",
+    "importance_mean": 0.038326324786324806,
+    "importance_std": 0.010685592962880852
+  }
+]

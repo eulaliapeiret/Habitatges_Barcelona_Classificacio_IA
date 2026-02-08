@@ -1,0 +1,7 @@
+{
+    "C": 100.0,
+    "class_weight": "balanced",
+    "gamma": 0.0018478497974222907,
+    "shrinking": true,
+    "tol": 0.01
+}

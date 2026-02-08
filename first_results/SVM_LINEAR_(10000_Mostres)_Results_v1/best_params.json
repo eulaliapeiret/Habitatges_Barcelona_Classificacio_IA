@@ -1,0 +1,7 @@
+{
+    "C": 10,
+    "class_weight": "balanced",
+    "dual": true,
+    "loss": "squared_hinge",
+    "penalty": "l2"
+}

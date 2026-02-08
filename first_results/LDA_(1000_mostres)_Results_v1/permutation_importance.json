@@ -1,0 +1,52 @@
+[
+  {
+    "feature": "UNITPRICE",
+    "importance_mean": 0.08026085470085471,
+    "importance_std": 0.02336313767521024
+  },
+  {
+    "feature": "CADCONSTRUCTIONYEAR",
+    "importance_mean": 0.06896256410256413,
+    "importance_std": 0.016028632690786606
+  },
+  {
+    "feature": "CADASTRALQUALITYID",
+    "importance_mean": 0.06767880341880343,
+    "importance_std": 0.01756598963306729
+  },
+  {
+    "feature": "CADMAXBUILDINGFLOOR",
+    "importance_mean": 0.019531794871794877,
+    "importance_std": 0.018704652912773685
+  },
+  {
+    "feature": "HASEASTORIENTATION",
+    "importance_mean": 0.01735418803418804,
+    "importance_std": 0.009516433400596134
+  },
+  {
+    "feature": "ISINTOPFLOOR",
+    "importance_mean": 0.017064957264957287,
+    "importance_std": 0.006428688258657989
+  },
+  {
+    "feature": "HASLIFT",
+    "importance_mean": 0.01486119658119658,
+    "importance_std": 0.012497840217825953
+  },
+  {
+    "feature": "BUILTTYPEID_3",
+    "importance_mean": 0.0124280341880342,
+    "importance_std": 0.007788370703279524
+  },
+  {
+    "feature": "ISDUPLEX",
+    "importance_mean": 0.012043589743589758,
+    "importance_std": 0.003407467209739246
+  },
+  {
+    "feature": "CONSTRUCTEDAREA",
+    "importance_mean": 0.011327521367521376,
+    "importance_std": 0.010710543583438167
+  }
+]

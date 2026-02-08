@@ -1,0 +1,75 @@
+{
+    "Ciutat Vella": {
+        "precision": 0.6363636363636364,
+        "recall": 0.56,
+        "f1-score": 0.5957446808510638,
+        "support": 25.0
+    },
+    "Eixample": {
+        "precision": 0.5555555555555556,
+        "recall": 0.5769230769230769,
+        "f1-score": 0.5660377358490566,
+        "support": 52.0
+    },
+    "Gr\u00e0cia": {
+        "precision": 0.3333333333333333,
+        "recall": 0.23076923076923078,
+        "f1-score": 0.2727272727272727,
+        "support": 13.0
+    },
+    "Horta-Guinard\u00f3": {
+        "precision": 0.5833333333333334,
+        "recall": 0.35,
+        "f1-score": 0.4375,
+        "support": 20.0
+    },
+    "Les Corts": {
+        "precision": 0.2,
+        "recall": 0.25,
+        "f1-score": 0.2222222222222222,
+        "support": 4.0
+    },
+    "Nou Barris": {
+        "precision": 0.4117647058823529,
+        "recall": 0.5384615384615384,
+        "f1-score": 0.4666666666666667,
+        "support": 13.0
+    },
+    "Sant Andreu": {
+        "precision": 0.25,
+        "recall": 0.1111111111111111,
+        "f1-score": 0.15384615384615385,
+        "support": 9.0
+    },
+    "Sant Mart\u00ed": {
+        "precision": 0.3,
+        "recall": 0.34615384615384615,
+        "f1-score": 0.32142857142857145,
+        "support": 26.0
+    },
+    "Sants-Montju\u00efc": {
+        "precision": 0.3225806451612903,
+        "recall": 0.5,
+        "f1-score": 0.39215686274509803,
+        "support": 20.0
+    },
+    "Sarri\u00e0-Sant Gervasi": {
+        "precision": 0.5625,
+        "recall": 0.5,
+        "f1-score": 0.5294117647058824,
+        "support": 18.0
+    },
+    "accuracy": 0.455,
+    "macro avg": {
+        "precision": 0.4155431209629503,
+        "recall": 0.39634188034188034,
+        "f1-score": 0.39577419310419876,
+        "support": 200.0
+    },
+    "weighted avg": {
+        "precision": 0.467887669388381,
+        "recall": 0.455,
+        "f1-score": 0.45346448323901867,
+        "support": 200.0
+    }
+}

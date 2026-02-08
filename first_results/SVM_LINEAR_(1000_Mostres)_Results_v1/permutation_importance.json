@@ -1,0 +1,52 @@
+[
+  {
+    "feature": "CADASTRALQUALITYID",
+    "importance_mean": 0.08259863247863247,
+    "importance_std": 0.017285149566296995
+  },
+  {
+    "feature": "UNITPRICE",
+    "importance_mean": 0.07399709401709402,
+    "importance_std": 0.021373755986841072
+  },
+  {
+    "feature": "PRICE",
+    "importance_mean": 0.07032273504273506,
+    "importance_std": 0.020452973634631742
+  },
+  {
+    "feature": "CADCONSTRUCTIONYEAR",
+    "importance_mean": 0.052309401709401716,
+    "importance_std": 0.015242356331842602
+  },
+  {
+    "feature": "CADMAXBUILDINGFLOOR",
+    "importance_mean": 0.035715213675213686,
+    "importance_std": 0.013723618227201008
+  },
+  {
+    "feature": "CADDWELLINGCOUNT",
+    "importance_mean": 0.029343076923076927,
+    "importance_std": 0.012098483667967069
+  },
+  {
+    "feature": "CONSTRUCTEDAREA",
+    "importance_mean": 0.021989401709401703,
+    "importance_std": 0.019723907350664267
+  },
+  {
+    "feature": "ROOMNUMBER",
+    "importance_mean": 0.01981487179487178,
+    "importance_std": 0.01305556320561556
+  },
+  {
+    "feature": "HASEASTORIENTATION",
+    "importance_mean": 0.017355555555555555,
+    "importance_std": 0.007146561251148313
+  },
+  {
+    "feature": "HASDOORMAN",
+    "importance_mean": 0.013452649572649585,
+    "importance_std": 0.010029886665244136
+  }
+]
